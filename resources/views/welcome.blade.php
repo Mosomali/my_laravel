@@ -1,0 +1,21 @@
+
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>moha Network</title>
+</head>
+<body>
+  <h1>Welcome to the moha Network</h1>
+  <p>Click the button below to view the list of moha.</p>
+ 
+ 
+  <a href="/moha" class="btn">
+    Find moha!
+  </a>
+  <br>
+  <a href="/hello" class="btn">
+  find hi
+  </a>
+</body>
+</html>
